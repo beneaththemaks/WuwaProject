@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-RMFixToolEditor-0007-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\Project\UnrealEngine\Project\Shader\Intermediate\Build\Win64\x64\ShaderEditor\DebugGame\UnrealEd\SharedPCH.UnrealEd.Project.NonOptimized.ValApi.Cpp20.InclOrderOldest.h.obj"
+"D:\Project\UnrealEngine\Project\Shader\Plugins\RMFixTool5.4\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\RMFixToolEditor\RMFixToolEditor.cpp.obj"
+"D:\Project\UnrealEngine\Project\Shader\Plugins\RMFixTool5.4\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\RMFixToolEditor\Default.rc2.res"
+/OUT:"D:\Project\UnrealEngine\Project\Shader\Plugins\RMFixTool5.4\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\RMFixToolEditor\UnrealEditor-RMFixToolEditor-0007-Win64-DebugGame.lib"
